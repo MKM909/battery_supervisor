@@ -1,0 +1,5 @@
+package com.batterysup.premium.code.fragment;
+
+public class BatteryInfoFragment
+{
+}

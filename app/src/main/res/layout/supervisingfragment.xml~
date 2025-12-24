@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="fill_parent"
+	android:gravity="center"
+	android:background="@drawable/battery"
+	android:layout_height="fill_parent"
+	android:orientation="vertical">
+
+
+			<android.support.v7.widget.CardView
+				android:id="@+id/detail"
+				android:layout_width="300dp"
+				android:layout_height="450dp"
+				android:layout_marginTop="-25dp"
+				android:layout_marginBottom="56dp"
+				android:layout_marginLeft="16dp"
+				android:layout_marginRight="16dp"
+				app:cardElevation="20dp"
+				app:cardBackgroundColor="#2373F8"
+				android:layout_gravity="center"
+				app:cardCornerRadius="20dp">
+
+				<LinearLayout
+					xmlns:android="http://schemas.android.com/apk/res/android"
+					android:layout_width="fill_parent"
+					android:background="@drawable/background2"
+					android:layout_height="fill_parent"
+					android:gravity="center"
+					android:layout_gravity="center_horizontal|center_vertical"
+					android:orientation="vertical">
+
+					<RelativeLayout
+						xmlns:android="http://schemas.android.com/apk/res/android"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_gravity="center"
+						android:orientation="vertical">
+
+
+						<ProgressBar
+							android:id="@+id/progressbar"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginTop="30dip"
+							android:layout_gravity="center"
+							android:minWidth="200dip"
+							android:minHeight="100dip"
+							android:max="100"
+							android:layout_centerHorizontal="true"
+							android:layout_centerVertical="true"
+							android:layout_centerInParent="true"
+							android:progressDrawable="@drawable/custom_hprogressbar"
+							style="?android:attr/progressBarStyleHorizontal"/>
+
+
+						<TextView
+							android:id="@+id/percent"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:textSize="20sp"
+							android:textStyle="bold"
+							android:gravity="center"
+							android:layout_marginTop="20dp"
+							android:layout_centerHorizontal="true"
+							android:layout_centerVertical="true"
+							android:layout_centerInParent="true"
+							android:textColor="#ffffff" />
+
+
+					</RelativeLayout>
+
+					<TextView
+						android:id="@+id/tv"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:textSize="20sp"
+						android:gravity="center"
+						android:layout_gravity="center"
+						android:textColor="#ffffff" />
+
+
+
+
+					<TextView
+						android:id="@+id/details"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Welcome to Battery Supervisor"
+						android:textSize="26sp"
+						android:gravity="center"
+						android:layout_gravity="center"
+						android:textColor="#ffffff" />
+
+				</LinearLayout>
+
+			</android.support.v7.widget.CardView>
+
+
+			<Button
+				android:layout_width="300dp"
+				android:layout_height="wrap_content"
+				android:padding="5dp"
+				android:textAppearance="?android:attr/textAppearanceMedium"
+				android:gravity="center"
+				android:textSize="26sp"
+				android:layout_gravity="bottom|center"
+				android:text="Start Supervising"
+				android:textColor="#ffffff"
+				android:background="@drawable/buttonstyle"
+				android:layout_marginTop="25dp"
+				android:layout_marginBottom="25dp"
+				android:id="@+id/startBtn" />
+
+			<Button
+				android:layout_width="300dp"
+				android:layout_height="wrap_content"
+				android:padding="5dp"
+				android:textAppearance="?android:attr/textAppearanceMedium"
+				android:gravity="center"
+				android:textSize="26sp"
+				android:layout_gravity="bottom|center"
+				android:text="Stop Supervising"
+				android:textColor="#ffffff"
+				android:background="@drawable/buttonstyle"
+				android:layout_marginBottom="15dp"
+				android:id="@+id/stopBtn" />
+
+		</LinearLayout>
+	
